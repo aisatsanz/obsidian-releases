@@ -32807,5 +32807,12 @@
     "author": "Lenonss",
     "description": "This plugin has not been manually reviewed by Obsidian staff. 任务列表管理组件，支持集中式任务数据库，提供新增、编辑、状态切换和移除功能。",
     "repo": "lenonss/obsidian-tasklist"
+  },
+  {
+    "id": "pokemon-pet",
+    "name": "Pokemon Pet",
+    "author": "aisatsanz",
+    "description": "This plugin has not been manually reviewed by Obsidian staff. Adds a collectible Pokemon pet that wanders around your Obsidian window, reacts to typing, catches wild Pokemon, and provides Pomodoro timer notifications.",
+    "repo": "aisatsanz/obsidian-pokemon-pet"
   }
 ]
